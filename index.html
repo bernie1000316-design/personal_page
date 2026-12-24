@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="陳柏語的個人介紹網站">
+  <title>陳柏語｜個人介紹</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      color: #f5f7ff;
+      background: radial-gradient(circle at top left, #294b70, transparent 45%),
+                  linear-gradient(135deg, #101827, #182b3e 55%, #253c50);
+    }
+    .profile {
+      width: min(100%, 680px);
+      padding: 48px 36px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 28px;
+      background: rgba(255,255,255,.09);
+      box-shadow: 0 24px 70px rgba(0,0,0,.28);
+      backdrop-filter: blur(12px);
+    }
+    .avatar {
+      width: 104px;
+      height: 104px;
+      margin: 0 auto 20px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      font-size: 46px;
+      background: linear-gradient(135deg, #71d6c5, #7ca9ff);
+      box-shadow: 0 8px 28px rgba(90,190,210,.25);
+    }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.8rem); letter-spacing: .08em; }
+    .subtitle { margin: 12px 0 30px; color: #c5d4e5; }
+    .details { display: grid; gap: 14px; text-align: left; }
+    .item {
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.09);
+    }
+    .item h2 { margin: 0 0 7px; font-size: 1rem; color: #8fe0d2; }
+    .item p { margin: 0; line-height: 1.7; }
+    a { color: #a8d7ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 28px; color: #aebed0; font-size: .9rem; }
+    @media (max-width: 480px) {
+      .profile { padding: 36px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="profile">
+    <div class="avatar" aria-hidden="true">👋</div>
+    <h1>陳柏語</h1>
+    <p class="subtitle">歡迎來到我的個人介紹網站！</p>
+
+    <section class="details" aria-label="個人資料">
+      <div class="item">
+        <h2>🎮 興趣</h2>
+        <p>打遊戲，享受探索與挑戰的樂趣。</p>
+      </div>
+      <div class="item">
+        <h2>🏃 專長</h2>
+        <p>跑步，喜歡運動和挑戰自己。</p>
+      </div>
+      <div class="item">
+        <h2>📷 Instagram</h2>
+        <p><a href="https://www.instagram.com/o.oqoq_67/" target="_blank" rel="noopener noreferrer">@o.oqoq_67</a></p>
+      </div>
+    </section>
+
+    <footer>謝謝你的到訪！</footer>
+  </main>
+</body>
+</html>
