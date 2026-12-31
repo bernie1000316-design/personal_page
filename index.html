@@ -18,7 +18,10 @@
       background: radial-gradient(circle at top left, #294b70, transparent 45%),
                   linear-gradient(135deg, #101827, #182b3e 55%, #253c50);
     }
+    /* Animista FLIP-2：個人介紹卡片從上方翻轉進場 */
     .profile {
+      animation: flip-2-hor-top-fwd 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+      transform-style: preserve-3d;
       width: min(100%, 680px);
       padding: 48px 36px;
       text-align: center;
@@ -51,6 +54,21 @@
     a { color: #a8d7ff; text-decoration: none; }
     a:hover { text-decoration: underline; }
     footer { margin-top: 28px; color: #aebed0; font-size: .9rem; }
+    @keyframes flip-2-hor-top-fwd {
+      0% {
+        transform: translateY(0) translateZ(0) rotateX(0);
+        transform-origin: 50% 0%;
+      }
+      100% {
+        transform: translateY(-100%) translateZ(100px) rotateX(-180deg);
+        transform-origin: 50% 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .profile { animation: none; }
+    }
+
     @media (max-width: 480px) {
       .profile { padding: 36px 22px; }
     }
