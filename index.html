@@ -18,10 +18,7 @@
       background: radial-gradient(circle at top left, #294b70, transparent 45%),
                   linear-gradient(135deg, #101827, #182b3e 55%, #253c50);
     }
-    /* Animista FLIP-2：個人介紹卡片從上方翻轉進場 */
     .profile {
-      animation: flip-2-hor-top-fwd 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
-      transform-style: preserve-3d;
       width: min(100%, 680px);
       padding: 48px 36px;
       text-align: center;
@@ -53,6 +50,22 @@
     .item p { margin: 0; line-height: 1.7; }
     a { color: #a8d7ff; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .quote {
+      margin: 24px 0 0;
+      padding: 22px 18px;
+      border-radius: 16px;
+      background: rgba(143,224,210,.12);
+      border: 1px solid rgba(143,224,210,.25);
+    }
+    .quote-text {
+      margin: 0;
+      color: #8fe0d2;
+      font-size: clamp(1.2rem, 4vw, 1.65rem);
+      font-weight: 700;
+      letter-spacing: .08em;
+      animation: flip-2-hor-top-fwd 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) reverse both;
+      transform-style: preserve-3d;
+    }
     footer { margin-top: 28px; color: #aebed0; font-size: .9rem; }
     @keyframes flip-2-hor-top-fwd {
       0% {
@@ -66,7 +79,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .profile { animation: none; }
+      .quote-text { animation: none; }
     }
 
     @media (max-width: 480px) {
@@ -94,6 +107,10 @@
         <p><a href="https://www.instagram.com/o.oqoq_67/" target="_blank" rel="noopener noreferrer">@o.oqoq_67</a></p>
       </div>
     </section>
+
+    <blockquote class="quote" aria-label="人生語錄">
+      <p class="quote-text">人外有人，天外有天</p>
+    </blockquote>
 
     <footer>謝謝你的到訪！</footer>
   </main>
